@@ -36,3 +36,4 @@ Every push to `main` triggers `.github/workflows/deploy.yml`:
 ## Running Locally
 
 Open `index.html` directly in any web browser. No build tools or external packages are required.
+Verified automatic deployment via pull request.
